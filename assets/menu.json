@@ -1,0 +1,61 @@
+{
+  "iUserType":6,
+  "sUserType":"Lab Manager",
+  "bottombarMenu":[
+    {
+      "menuid":1,
+      "menuName":"Add Patient",
+      "iconUrl":"https://img.icons8.com/search"
+
+
+    },
+    {
+      "menuid":2,
+      "menuName":"Create & Link ABHA",
+      "iconUrl":"https://img.icons8.com/search"
+
+    },
+    {
+      "menuid":3,
+      "menuName":"Reports",
+      "iconUrl":"https://img.icons8.com/search"
+
+    },
+    {
+      "menuid":4,
+      "menuName":"My Profile",
+      "iconUrl":"https://img.icons8.com/search"
+
+    },
+    {
+      "menuid":5,
+      "menuName":"Pathologist",
+      "iconUrl":"https://img.icons8.com/search"
+
+    },
+    {
+      "menuid":6,
+      "menuName":"Contact Helpdesk",
+      "iconUrl":"https://img.icons8.com/search"
+
+    },
+    {
+      "menuid":7,
+      "menuName":"About",
+      "iconUrl":"https://img.icons8.com/search"
+
+    },
+    {
+      "menuid":8,
+      "menuName":"Logout",
+      "iconUrl":"https://img.icons8.com/search"
+
+    },
+    {
+      "menuid":9,
+      "menuName":"Bill",
+      "iconUrl":"https://img.icons8.com/bill"
+
+    }
+  ]
+}
